@@ -1,0 +1,25 @@
+/*
+ * Preview Pane Toggle for the Elastic skin
+ *
+ * On desktop-sized windows, hide the preview pane and let the message list
+ * fill the space. Below 769px Elastic shows one pane at a time already, so
+ * nothing changes there. Keep the breakpoint in sync with preview_pane.js.
+ */
+
+@media screen and (min-width: 769px) {
+    html.preview-pane-off body.task-mail.action-none #layout-content {
+        display: none !important;
+    }
+
+    html.preview-pane-off body.task-mail.action-none #layout-list {
+        flex: 1 1 auto !important;
+        width: auto !important; /* undo a width saved by the column resizer */
+        max-width: none !important;
+        border-right: 0;
+    }
+
+    /* Nothing to resize against once the preview pane is gone */
+    html.preview-pane-off body.task-mail.action-none #layout-list > .column-resizer {
+        display: none;
+    }
+}
