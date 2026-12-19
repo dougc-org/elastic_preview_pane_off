@@ -6,8 +6,8 @@
 // Show the preview pane for users who haven't chosen yet.
 // true  = Elastic's normal three-column layout (default)
 // false = message list only; messages open full-page on double-click or Enter
-$config['preview_pane_default'] = true;
+$config['elastic_preview_pane_default'] = true;
 
 // To force one layout for everyone and hide the option from users, set
-// $config['preview_pane'] in Roundcube's main config and add 'preview_pane'
+// $config['elastic_preview_pane'] in Roundcube's main config and add 'elastic_preview_pane'
 // to $config['dont_override'].

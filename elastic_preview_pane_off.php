@@ -25,14 +25,17 @@
  * along with this program. If not, see https://www.gnu.org/licenses/.
  */
 
-class preview_pane extends rcube_plugin
+class elastic_preview_pane_off extends rcube_plugin
 {
     public $task = 'mail|settings';
 
     /** @var rcmail */
     private $rc;
 
-    const PREF = 'preview_pane';
+    // Don't shorten this to 'preview_pane'. An old Roundcube option had that name,
+    // and rcube_config::fix_legacy_props() still converts it to 'layout' and
+    // drops it, so the user's choice would be lost.
+    const PREF = 'elastic_preview_pane';
 
     function init()
     {
@@ -61,9 +64,9 @@ class preview_pane extends rcube_plugin
                 "document.documentElement.className += ' preview-pane-off';",
                 'head_top'
             );
-            $this->rc->output->set_env('preview_pane_off', true);
-            $this->include_stylesheet('skins/elastic/preview_pane.css');
-            $this->include_script('preview_pane.js');
+            $this->rc->output->set_env('elastic_preview_pane_off', true);
+            $this->include_stylesheet('skins/elastic/elastic_preview_pane_off.css');
+            $this->include_script('elastic_preview_pane_off.js');
         }
     }
 
@@ -83,7 +86,7 @@ class preview_pane extends rcube_plugin
 
     private function preview_enabled()
     {
-        $default = (bool) $this->rc->config->get('preview_pane_default', true);
+        $default = (bool) $this->rc->config->get('elastic_preview_pane_default', true);
         $value   = $this->rc->config->get(self::PREF, null);
 
         return $value === null ? $default : (bool) $value;

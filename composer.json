@@ -1,20 +1,19 @@
 {
-    "name": "dougc/preview_pane",
+    "name": "dougc/elastic_preview_pane_off",
     "type": "roundcube-plugin",
     "description": "Adds a \"Show preview pane\" option to Roundcube's Elastic skin, so users can use a full-width message list and open messages full-page instead of in a preview pane.",
-    "keywords": ["roundcube", "plugin", "elastic", "preview pane", "layout"],
+    "keywords": [
+        "roundcube",
+        "plugin",
+        "elastic",
+        "preview pane",
+        "layout"
+    ],
     "license": "GPL-3.0-or-later",
-    "version": "1.0.0",
     "authors": [
         {
             "name": "Doug C",
             "role": "Lead"
-        }
-    ],
-    "repositories": [
-        {
-            "type": "composer",
-            "url": "https://plugins.roundcube.net"
         }
     ],
     "require": {

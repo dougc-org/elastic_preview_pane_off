@@ -28,20 +28,20 @@ Roundcube's core already has a "list mode" with no preview frame. Larry's *List*
 From your Roundcube folder:
 
 ```sh
-composer require dougc/preview_pane
+composer require dougc/elastic_preview_pane_off
 ```
 
 The Roundcube plugin installer will offer to enable it for you.
 
 ### By hand
 
-1. Copy this folder to `plugins/preview_pane` in your Roundcube installation. The folder must be named `preview_pane`.
+1. Copy this folder to `plugins/elastic_preview_pane_off` in your Roundcube installation. The folder must be named `elastic_preview_pane_off`.
 2. Add it to the plugin list in `config/config.inc.php`:
 
    ```php
    $config['plugins'] = [
        // ...your other plugins
-       'preview_pane',
+       'elastic_preview_pane_off',
    ];
    ```
 
@@ -53,19 +53,23 @@ Everything is optional. To change the defaults, copy `config.inc.php.dist` to `c
 
 | Option | Default | Meaning |
 |---|---|---|
-| `preview_pane_default` | `true` | Whether users who haven't changed the setting get the preview pane |
+| `elastic_preview_pane_default` | `true` | Whether users who haven't changed the setting get the preview pane |
 
 To set one layout for everyone and hide the option, put this in Roundcube's main `config/config.inc.php`:
 
 ```php
-$config['preview_pane'] = false;          // or true
-$config['dont_override'][] = 'preview_pane';
+$config['elastic_preview_pane'] = false;          // or true
+$config['dont_override'][] = 'elastic_preview_pane';
 ```
 
 ## Known limitations
 
 - With the preview pane off, the list keeps Elastic's two-line "widescreen" rows. It doesn't switch to Larry-style columns.
 - If a user changes the setting, it applies the next time the mailbox loads.
+
+## Changes
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## Translations
 

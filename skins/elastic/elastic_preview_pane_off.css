@@ -3,7 +3,7 @@
  *
  * On desktop-sized windows, hide the preview pane and let the message list
  * fill the space. Below 769px Elastic shows one pane at a time already, so
- * nothing changes there. Keep the breakpoint in sync with preview_pane.js.
+ * nothing changes there. Keep the breakpoint in sync with elastic_preview_pane_off.js.
  */
 
 @media screen and (min-width: 769px) {

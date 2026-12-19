@@ -11,12 +11,12 @@
  */
 
 window.rcmail && rcmail.addEventListener('init', function() {
-    if (rcmail.task != 'mail' || rcmail.env.action || !rcmail.env.preview_pane_off) {
+    if (rcmail.task != 'mail' || rcmail.env.action || !rcmail.env.elastic_preview_pane_off) {
         return;
     }
 
     var frame_name = rcmail.env.contentframe,
-        // Must match the media query in skins/elastic/preview_pane.css
+        // Must match the media query in skins/elastic/elastic_preview_pane_off.css
         // (Elastic's "small" breakpoint is 768px)
         mq = window.matchMedia ? window.matchMedia('(min-width: 769px)') : null;
 
