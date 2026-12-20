@@ -18,7 +18,8 @@ Roundcube's core already has a "list mode" with no preview frame. Larry's *List*
 
 ## Requirements
 
-- Roundcube 1.6, Elastic skin (it should also work on 1.5 and 1.7, but hasn't been tested on them)
+- Roundcube 1.6 or 1.7 (tested on 1.6.11 and 1.7.7; 1.5 may work, but hasn't been tested)
+- The Elastic skin, which comes with Roundcube. The Larry skin isn't needed.
 - PHP 7.3 or later
 
 ## Installation
@@ -64,6 +65,7 @@ $config['dont_override'][] = 'elastic_preview_pane';
 
 ## Known limitations
 
+- Elastic's message toolbar (Reply, Delete, Mark and so on) is part of the preview pane, so it's hidden along with it. In the list, press the Delete key or use the buttons that appear when you point at a message. For everything else, open the message.
 - With the preview pane off, the list keeps Elastic's two-line "widescreen" rows. It doesn't switch to Larry-style columns.
 - If a user changes the setting, it applies the next time the mailbox loads.
 
